@@ -12,7 +12,7 @@ import { usePathname } from "next/navigation";
 type NavItem = {
   name: string;
   link: string;
-  icon?: JSX.Element;
+  icon?: React.JSX.Element;
 };
 export const FloatingNav = ({
   logo,

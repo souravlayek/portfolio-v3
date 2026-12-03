@@ -1,10 +1,9 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import "./globals.css";
 import { Inter } from "next/font/google";
 import { ThemeProvider } from "@/components/theme-provider";
 import Header from "@/components/Header";
 import { IconBulbFilled } from "@tabler/icons-react";
-import "prismjs/themes/prism-tomorrow.css";
 
 import { Toaster } from "@/components/ui/toaster";
 
@@ -16,10 +15,6 @@ export const metadata: Metadata = {
   title: "Sourav Layek - Software Engineer and Architect",
   description:
     "Hi! I’m Sourav Layek – a tech enthusiast with a passion for turning ideas into reality. Whether it’s designing intuitive interfaces, coding up fun projects, or capturing life’s beauty through my lens, I love keeping things creative and exciting. Dive in, explore my work, and let’s bring some awesome ideas to life!",
-  themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "white" },
-    { media: "(prefers-color-scheme: dark)", color: "black" },
-  ],
   appleWebApp: {
     title: "Sourav Layek",
   },
@@ -81,6 +76,13 @@ export const metadata: Metadata = {
     "hire a website coder",
     "modern app design solutions",
     "creative web project ideas",
+  ],
+};
+
+export const viewport: Viewport = {
+  themeColor: [
+    { media: "(prefers-color-scheme: light)", color: "white" },
+    { media: "(prefers-color-scheme: dark)", color: "black" },
   ],
 };
 
