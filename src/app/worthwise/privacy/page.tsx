@@ -19,7 +19,7 @@ export default function WorthwisePrivacyPage() {
       <article className="prose prose-neutral dark:prose-invert mx-auto max-w-3xl prose-headings:scroll-mt-24 prose-table:text-sm prose-a:break-words">
         <h1>Worthwise Privacy Policy</h1>
         <p>
-          <strong>Effective date:</strong> 4 December 2026
+          <strong>Effective date:</strong> 21 December 2026
           <br />
           <strong>Developer:</strong> Sourav Layek
           <br />
@@ -28,8 +28,8 @@ export default function WorthwisePrivacyPage() {
         <p>
           Worthwise is a personal finance app for India. This policy explains,
           in plain words, what happens to your information when you use the
-          Worthwise Android app. The short version: your money data stays on
-          your phone, and we never see it.
+          Worthwise app on iPhone or Android. The short version: your money
+          data stays on your phone, and we never see it.
         </p>
 
         <h2 id="summary">1. Summary</h2>
@@ -97,9 +97,21 @@ export default function WorthwisePrivacyPage() {
           </li>
         </ul>
         <p>
-          Nothing is sent to us. Worthwise does not use Android&apos;s cloud
-          backup, so your data is not copied to Google Drive.
+          Nothing is sent to us. Device backups work differently on each
+          platform:
         </p>
+        <ul>
+          <li>
+            <strong>iPhone:</strong> if you back up your iPhone with iCloud or
+            a computer, Apple may include Worthwise&apos;s data in that backup,
+            like it does for other apps. You control this in your iPhone&apos;s
+            iCloud Backup settings, and we can&apos;t access those backups.
+          </li>
+          <li>
+            <strong>Android:</strong> Worthwise does not use Android&apos;s
+            cloud backup, so your data is not copied to Google Drive.
+          </li>
+        </ul>
 
         <h2 id="sync">4. Optional sync</h2>
         <p>
@@ -166,17 +178,24 @@ export default function WorthwisePrivacyPage() {
               </tr>
               <tr>
                 <td>
-                  <strong>Microphone</strong> <code>RECORD_AUDIO</code>
+                  <strong>Microphone</strong>
                 </td>
                 <td>
-                  Only for voice quick add, and only while you are tapping the
-                  mic button.
+                  Only for voice quick add, and only after you tap the mic
+                  button.
                 </td>
               </tr>
               <tr>
                 <td>
-                  <strong>Notifications</strong>{" "}
-                  <code>POST_NOTIFICATIONS</code>
+                  <strong>Speech recognition</strong> (iPhone)
+                </td>
+                <td>
+                  Only for voice quick add, to turn what you say into text.
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <strong>Notifications</strong>
                 </td>
                 <td>
                   To show reminders for renewals, EMIs and budgets. Reminders
@@ -187,8 +206,8 @@ export default function WorthwisePrivacyPage() {
           </table>
         </div>
         <p>
-          You can deny or remove the microphone and notification permissions at
-          any time in Android settings. The rest of the app keeps working.
+          You can deny or remove these permissions at any time in your
+          phone&apos;s settings. The rest of the app keeps working.
         </p>
         <p>
           <strong>Home screen widgets:</strong> widgets show totals such as net
@@ -206,14 +225,16 @@ export default function WorthwisePrivacyPage() {
           <strong>Voice input (optional).</strong> Quick add lets you speak a
           transaction, like &ldquo;Coffee 180 from HDFC&rdquo;. Your speech is
           turned into text by your phone&apos;s own speech recognition service
-          (on most Android phones, this is provided by Google). That service
-          may process the audio under its provider&apos;s privacy policy.
+          (Apple&apos;s on iPhone, and usually Google&apos;s on Android). That
+          service may send the audio to its provider for processing, under that
+          provider&apos;s privacy policy.
           Worthwise itself does not record, store or send any audio.
         </p>
         <p>
           <strong>On-device AI (optional, where supported).</strong> To
           understand quick add sentences, Worthwise can use your phone&apos;s
-          built-in on-device AI model (Gemini Nano) where available. It runs on
+          built-in on-device AI model where available (Apple Intelligence on
+          iPhone, Gemini Nano on Android). It runs on
           your phone, and the text is not sent to us. If it&apos;s not
           available, the app uses simple rules on your phone instead.
         </p>
@@ -238,7 +259,7 @@ export default function WorthwisePrivacyPage() {
           </li>
           <li>
             <strong>Export:</strong> you can export your data as a CSV file and
-            send it anywhere through Android&apos;s share menu. Where it goes is
+            send it anywhere through your phone&apos;s share menu. Where it goes is
             up to you.
           </li>
         </ol>
@@ -255,9 +276,11 @@ export default function WorthwisePrivacyPage() {
           <li>
             <strong>Erase on your phone:</strong> go to{" "}
             <strong>Settings → Erase all data</strong>. This deletes all your
-            financial data and settings, and clears your sync settings, from
-            the device. Uninstalling the app also removes everything stored on
-            the device.
+            financial data and your sync settings from the device. Simple
+            preferences, such as dark mode, stay until you uninstall. Uninstalling the app also removes your
+            financial data and settings from the device. On iPhone, saved sync
+            settings can stay in the system keychain after uninstalling, so use
+            Erase all data first if you turned sync on.
           </li>
           <li>
             <strong>Erase on a sync server:</strong> erasing in the app does{" "}
